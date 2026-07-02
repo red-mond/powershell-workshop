@@ -8,5 +8,7 @@ The internal commands in PowerShell are called cmdlets.
   # Examples
   Get-Process
   Get-Service
+  Get-LocalUser
+  
 
 
