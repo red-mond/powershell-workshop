@@ -1,2 +1,12 @@
-# powershell-workshop
-Demo repo
+# PowerShell Workshop 
+
+## Cmdlets
+
+The internal commands in PowerShell are called cmdlets.
+
+  ```` powershell
+  # Examples
+  Get-Process
+  Get-Service
+
+
